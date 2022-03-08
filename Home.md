@@ -20,3 +20,6 @@ The following topics will be added
 - Intro-Screen
 - Battle-Animation
 - Pokemon-Data
+
+## Zelda-RPG-Related Functions
+- Level-Editor / Level-File
