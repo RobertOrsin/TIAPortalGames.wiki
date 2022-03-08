@@ -23,11 +23,20 @@ Each variable (120) now have to get linked to the graphics-io-fields. I found no
 ### Map-Data (Data Generation)
 
 #### Static Map
+If the game does not scroll the map during gameplay, the map-data can be loaded directly onto to display-variables. It is recomended though to first write to temporary variables which then get loaded onto the display-variables.
+This way map-information can be manipulated depending on the gamestate and the display is not flickering during those changes.
+    
+    SmartTags(“Tiles_0“) = Array(0,0,0,0,0,0,0,0,0,0,0,0)
+    SmartTags(“Tiles_1“) = Array(0,0,0,0,0,0,0,0,0,0,0,0)
+    ‘Do this for all rows.
 
-tbc
+See the pages specificaly for the zelda-like game for more details on handling collision and enemies.
 
 #### Scrolling Map
+For the scrolling version map-data is bigger as the part which is displayed (obviously). The map is created as a whole and with a x-y-pointer (two integer values) a part of this map is loaded onto the display values.
 
-tbc
+    Here should be some code
+
+For now i have no overflow-check. In the future, if the map is on the edge the character is moving to the side. For now the character is staticly placed in the middle of the screen and the edges of the map should be blocked.
 
 
