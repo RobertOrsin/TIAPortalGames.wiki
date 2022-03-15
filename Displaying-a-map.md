@@ -30,13 +30,18 @@ This way map-information can be manipulated depending on the gamestate and the d
     SmartTags(“Tiles_1“) = Array(0,0,0,0,0,0,0,0,0,0,0,0)
     ‘Do this for all rows.
 
-See the pages specificaly for the zelda-like game for more details on handling collision and enemies.
+See the pages specifically for the zelda-like game for more details on handling collision and enemies.
 
 #### Scrolling Map
 For the scrolling version map-data is bigger as the part which is displayed (obviously). The map is created as a whole and with a x-y-pointer (two integer values) a part of this map is loaded onto the display values.
 
     Here should be some code
 
-For now i have no overflow-check. In the future, if the map is on the edge the character is moving to the side. For now the character is staticly placed in the middle of the screen and the edges of the map should be blocked.
+For now i have no overflow-check. In the future, if the map is on the edge the character is moving to the side. For now the character is statically placed in the middle of the screen and the edges of the map should be blocked.
+
+To achieve the scrolling-effect the tile-map expands the view of the player by one tile in each direction. If the player moves the whole map is shifted in the opposite direction and reloaded with the new x-y-pointer. By blocking the tiles on the edge the map looks like it is scrolling.
+
+![scrolling](https://user-images.githubusercontent.com/39116976/158335464-473c99e9-6ebf-4119-9a11-13653752cc68.gif)
+
 
 
